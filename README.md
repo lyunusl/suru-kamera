@@ -2,7 +2,7 @@
 
 Sürü Kamera, ahırın ya da kümesin kapısına bakan bir kameradan hayvanların giriş ve çıkışını sayar: sığır, koyun/keçi, at ve tavuk. Sınıf başına kaç hayvanın girdiğini, çıktığını ve içeride kaldığını canlı gösterir; kapanış saatinde eksik hayvan varsa, izin verilmeyen saatte hayvan çıkarsa ya da kapıda yığılma olursa uyarı verir. Görüntü işleme bilgisayarınızdaki **AugeLab Studio**'da, Studio penceresi açılmadan (arayüzsüz) yapılır.
 
-**Bu bir prototiptir.** Sayım yapay tespit dizileriyle ve yapay zekâ ile üretilmiş iki örnek klipte denendi; gerçek bir çiftlik kamerasıyla henüz denenmedi. Sonuçlar ve bilinen sınırlar aşağıda, [Ölçülen sonuçlar](#ölçülen-sonuçlar) ve [Sınırlar](#sınırlar) bölümlerinde. Elle yapılan sayımın yerini tutmaz.
+**Bu bir prototiptir.** Sayım yapay tespit dizileriyle ve yapay zekâ ile üretilmiş iki örnek klipte denendi; gerçek bir çiftlik kamerasıyla henüz denenmedi. Bilinen sınırlar aşağıda, [Sınırlar](#sınırlar) bölümünde. Elle yapılan sayımın yerini tutmaz.
 
 ## Neler yapabilirsiniz?
 
@@ -46,20 +46,6 @@ Beklenen sayı, kapanış saati ve çıkış saatleri girilmemişse ilgili uyar�
 | Kişi gizleme | deneysel | Kişi kutuları bulanıklaştırılır; modelin kaçırdığı kişi bulanıklaşmaz. |
 
 Panelin **Kurallar** ekranı da bu durumları gösterir.
-
-## Ölçülen sonuçlar
-
-Sayım, `ornekler/videolar/` içindeki iki örnek klipte gerçek, arayüzsüz bir AugeLab Studio koşusuyla (panelin **Örnek analizi çalıştır** düğmesinin yaptığı koşu) denendi. Klipler gerçek kamera kaydı değildir; yapay zekâ ile üretildi (bkz. [Örnek videolar](#örnek-videolar)).
-
-| Klip | Sürü Kamera'nın sayımı | Elle sayım |
-|---|---|---|
-| Kümes (tavuklar küçük kümes kapısından çıkıyor, 10 sn) | **18 çıkan / 0 giren** | yaklaşık 20–24 çıkan |
-| Ahır (inekler avludan ahıra giriyor, 10 sn) | **34 giren / 7 çıkan** | elle sayılmadı; gözle kaba tahmin 25–35 giren |
-
-- Kümes klibinde sayım elle sayımın altında kaldı: kalabalıkta bazı tavuklar ya hiç bulunmadı ya da izleri karıştı.
-- Ahır klibi elle sayılmadığı için bu sayımın doğruluğu bilinmiyor; 7 çıkan sayımının ne kadarının gerçek geri dönüş, ne kadarının iz karışması olduğu ölçülmedi.
-- Hazır COCO modeli kalabalıkta çok hayvan kaçırır: kümes klibinin son karesinde yaklaşık 38 tavuk var, 0,25 güven eşiğinde bunların yalnızca birkaçı bulunuyor.
-- Analiz hızı (optik akış eklenmeden önce, bir geliştirme bilgisayarında, Intel i9-13900HX işlemcide, AugeLab Studio'nun Python'unda ölçüldü): 1280×720 videoda tam analiz Ahır profilinde (640) kare başına yaklaşık 34 ms, Kümes profilinde (960) yaklaşık 61 ms. Daha yavaş bilgisayarda analiz hızı düşer; her kamera ayrı bir Studio süreci açar.
 
 ## Sınırlar
 
