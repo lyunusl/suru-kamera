@@ -1,0 +1,45 @@
+{
+ "ad": "Kümes · Çıkış kapısı (örnek)",
+ "kod": "kumes",
+ "kamera": {
+  "tur": "dosya",
+  "yol": "videolar/kumes.mp4",
+  "baslangic": "2026-11-29T07:14:32"
+ },
+ "profil": "kumes",
+ "kapilar": [
+  {
+   "ad": "Kapı",
+   "cizgi": [
+    [
+     0.25,
+     0.8
+    ],
+    [
+     1.0,
+     0.28
+    ]
+   ],
+   "ic": [
+    0.35,
+    0.35
+   ]
+  }
+ ],
+ "bant": 0.03,
+ "sayim": {
+  "baslangic": {},
+  "beklenen": {
+   "kanatli": 20
+  },
+  "kapanis_saati": "20:00",
+  "sifirlama_saati": "",
+  "cikis_saatleri": [
+   {
+    "bas": "06:00",
+    "bit": "19:00"
+   }
+  ]
+ },
+ "kisi_gizle": true
+}

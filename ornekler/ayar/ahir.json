@@ -1,0 +1,45 @@
+{
+ "ad": "Ahır · Ana kapı (örnek)",
+ "kod": "ahir",
+ "kamera": {
+  "tur": "dosya",
+  "yol": "videolar/ahir.mp4",
+  "baslangic": "2026-11-29T05:42:00"
+ },
+ "profil": "ahir",
+ "kapilar": [
+  {
+   "ad": "Kapı",
+   "cizgi": [
+    [
+     0.5,
+     0.25
+    ],
+    [
+     0.62,
+     1.0
+    ]
+   ],
+   "ic": [
+    0.85,
+    0.7
+   ]
+  }
+ ],
+ "bant": 0.03,
+ "sayim": {
+  "baslangic": {},
+  "beklenen": {
+   "sigir": 40
+  },
+  "kapanis_saati": "20:00",
+  "sifirlama_saati": "",
+  "cikis_saatleri": [
+   {
+    "bas": "05:00",
+    "bit": "20:00"
+   }
+  ]
+ },
+ "kisi_gizle": true
+}
